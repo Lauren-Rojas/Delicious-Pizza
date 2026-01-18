@@ -1,0 +1,183 @@
+html{
+	font-size: 15px;
+}
+*{
+	margin: 0;
+	padding: 0;
+	text-decoration: none;
+	box-sizing: border-box;
+	font-family: Arial, Helvetica, sans-serif;
+	list-style-type: none;
+}
+body{
+	background-color: #fffefe;
+}
+a{
+    color: #fff;
+}
+
+/* #region HEADER */
+
+header{
+    width: 100%;
+    height: auto;
+    background-image: url(../img/pizza-banner.jpg);
+    background-size: cover;
+    background-position: right;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#main_nav{
+    width: 100%;
+    height: auto;
+    background-color: #000;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+#main_nav ul{
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+#main_nav h3{
+    font-size: 1.5rem;
+}
+
+#main_nav ul .dorado{
+    color: #c19e03;
+}
+
+#main_text{
+    margin: auto 1.2rem;
+    border: 1px solid #fff;
+    background-color: #00000092;
+    padding: 1.5rem; 
+    
+}
+
+#main_text p{
+    margin: 0.5rem 0 ;
+}
+
+#boton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#main_text button{
+    background-color: #c19e03;
+    color: #fff;
+    padding: 1rem;
+    border: none;
+}
+
+#contenedortext{
+    width: 100%;
+    height: auto;
+    padding: 6rem 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;  
+}
+
+/* #endregion HEADER */
+
+/* #region Main */
+
+main{
+    padding: 2rem;
+}
+
+.info h1 , p{
+    margin-bottom: 1rem;
+}
+
+#group_cards{
+    gap: 0.8rem;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+.card{
+    height: auto;
+	width: auto;	
+	border: 0.1rem solid #3f3e3e;
+	margin: 1rem 0;
+	padding: 0.5rem;
+}
+
+.card img{
+    width: 100%;
+    height: 100%;
+}
+
+.card button{
+    width: 100%;
+    padding: 1rem;
+    background-color: #c19e03;
+    border: none;
+    font-weight: bold;
+}
+
+/* #endregion Main */
+
+/* #region Footer */
+footer{
+    width: auto;
+    height: 4rem;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* #endregion Footer */
+
+
+
+@media (min-width:800px){
+    #group_cards{
+        display: grid;
+        grid-template-columns: repeat(2 , 1fr);
+    }
+}
+
+@media (min-width:1200px){
+
+    #main_nav{
+        display: flex;
+        justify-content: space-between;
+        background-color: #000000a1;
+    }
+    #contenedortext{
+        width: 100%;
+        height: auto;
+        display: flex;
+        align-items: end;
+    }
+
+    #main_text{
+        width: 50%;
+    }
+
+    #boton{
+        justify-content: start;
+    }
+
+    #group_cards{
+        display: grid;
+        grid-template-columns: repeat(3 , 1fr);
+    }
+}
